@@ -1,0 +1,6 @@
+{
+  "name": "Forma — E-Commerce Storefront Explorer",
+  "description": "Explore adaptive e-commerce storefront templates ranging from multi-SKU product catalogs to immersive 3D product showcases and editorial boutiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
